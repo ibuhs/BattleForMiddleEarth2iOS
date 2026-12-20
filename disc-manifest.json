@@ -1,0 +1,13 @@
+{
+  "title": "The Lord of the Rings: The Battle for Middle-earth II",
+  "title_id": "454107DF",
+  "version": "0.0.0.6",
+  "discs": {
+    "1": {
+      "media_id": "15EBA2C6",
+      "executables": {
+        "default.xex": "3172f89a5cf0d440442c9cbfcc93990c1bfe886f907bc735664efad40cbe33dc"
+      }
+    }
+  }
+}
